@@ -196,7 +196,7 @@ cloudlab/
 - **DigitalOcean Account** - [Sign up](https://www.digitalocean.com/)
 - **Terraform Cloud Account** - [Sign up](https://app.terraform.io/)
 - **GitHub Account** - For hosting code and CI/CD
-- **Terraform CLI** (>= 1.0) - [Install](https://developer.hashicorp.com/terraform/install)
+- **Terraform CLI** (>= 1.8) - [Install](https://developer.hashicorp.com/terraform/install)
 - **SSH Keys** - For accessing the droplet
 
 ## Technology Stack

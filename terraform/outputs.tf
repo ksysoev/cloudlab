@@ -65,10 +65,10 @@ output "cloudflare_zone_id" {
 
 output "dns_root_domain" {
   description = "Root domain DNS record (not proxied for SSH access)"
-  value       = "${cloudflare_record.root.name == "@" ? var.cloudflare_zone_name : cloudflare_record.root.hostname} -> ${cloudflare_record.root.content} (proxied: ${cloudflare_record.root.proxied})"
+  value       = "${cloudflare_dns_record.root.name} -> ${cloudflare_dns_record.root.content} (proxied: ${cloudflare_dns_record.root.proxied})"
 }
 
 output "dns_wildcard_domain" {
   description = "Wildcard domain DNS record (proxied through Cloudflare)"
-  value       = "${cloudflare_record.wildcard.hostname} -> ${cloudflare_record.wildcard.content} (proxied: ${cloudflare_record.wildcard.proxied})"
+  value       = "${cloudflare_dns_record.wildcard.name} -> ${cloudflare_dns_record.wildcard.content} (proxied: ${cloudflare_dns_record.wildcard.proxied})"
 }
