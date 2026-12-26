@@ -1,5 +1,6 @@
 terraform {
-  required_version = ">= 1.0"
+  # 1.8+ is required for moved blocks across resource types (see cloudflare.tf)
+  required_version = ">= 1.8"
 
   required_providers {
     digitalocean = {
